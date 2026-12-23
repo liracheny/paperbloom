@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI Coloring Book Generator | PaperBloom</title>
+<meta name="description" content="Plan printable coloring pages with PaperBloom. Explore hand-drawn samples and create pages after an AI service is configured.">
+<style>
+:root{--ink:#252b3d;--muted:#62697a;--paper:#fbf8f1;--coral:#e77964;--blue:#4167a0;--line:#ded9cb}*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--ink);font-family:system-ui,-apple-system,sans-serif;line-height:1.55}a{color:inherit}button,input,select,textarea{font:inherit}button{cursor:pointer}button:focus-visible,a:focus-visible,textarea:focus-visible,select:focus-visible{outline:3px solid #446ba5;outline-offset:3px}
+header{border-bottom:1px solid var(--line);background:#fffdf8}nav{max-width:1160px;margin:auto;padding:18px 24px;display:flex;align-items:center;justify-content:space-between;gap:18px}.brand{font-family:Georgia,serif;font-weight:bold;font-size:1.45rem;text-decoration:none}.brand span{color:var(--coral)}.navlinks{display:flex;gap:24px;font-size:.9rem}.navlinks a{text-decoration:none}.navlinks a:hover{text-decoration:underline}
+.wrap{max-width:1160px;margin:auto;padding:0 24px}.hero{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center;padding-top:64px;padding-bottom:68px}.eyebrow{font-size:.75rem;font-weight:800;letter-spacing:.13em;text-transform:uppercase;color:var(--blue)}h1,h2,h3{font-family:Georgia,serif;line-height:1.1}h1{font-size:clamp(2.8rem,5vw,4.8rem);letter-spacing:-.045em;margin:16px 0 22px}h1 em{color:var(--coral);font-style:italic}.lead{font-size:1.1rem;color:var(--muted);max-width:31rem}.cta,.primary{display:inline-block;background:var(--ink);color:white;border:0;border-radius:999px;padding:14px 23px;text-decoration:none;font-weight:700}.cta:hover,.primary:hover{background:#3d4764}.hero-note{font-size:.82rem;color:var(--muted);margin-top:20px}.hero-art{background:#e8edf5;border-radius:28px;padding:28px;position:relative}.sheet{background:white;border:1px solid #d3d7de;border-radius:8px;box-shadow:0 16px 30px #34406220;transform:rotate(3deg);padding:18px;max-width:390px;margin:auto}.sheet svg{display:block;width:100%;height:auto}.badge{position:absolute;left:12px;bottom:22px;background:#f5d681;border-radius:50%;width:100px;height:100px;display:grid;place-items:center;text-align:center;font-family:Georgia,serif;font-weight:bold;transform:rotate(-12deg)}
+.band{background:#f0dfb1;border-block:1px solid #e2ce99}.band .wrap{display:flex;justify-content:space-around;gap:24px;flex-wrap:wrap;padding:18px 24px;font-size:.85rem;font-weight:700}.section{padding:72px 0}.section-head{max-width:630px;margin-bottom:32px}.section h2{font-size:clamp(2.2rem,4vw,3.5rem);margin:8px 0 14px;letter-spacing:-.035em}.section-head p,.muted{color:var(--muted)}
+.studio{display:grid;grid-template-columns:1fr 1fr;gap:28px}.panel{background:#fffdf9;border:1px solid var(--line);border-radius:22px;padding:28px;box-shadow:0 8px 24px #3b342508}.panel h3{font-size:1.35rem;margin:0 0 18px}label{display:block;font-size:.88rem;font-weight:700;margin:16px 0 7px}textarea,select{width:100%;border:1px solid #cfc9bd;border-radius:10px;background:#fff;padding:12px;color:var(--ink)}
+textarea{resize:vertical;min-height:100px}.row{display:grid;grid-template-columns:1fr 1fr;gap:14px}.primary{width:100%;margin-top:20px}.status{font-size:.86rem;color:var(--muted);min-height:2.6em}.status.error{color:#9a3e32}
+.preview-top{display:flex;align-items:center;justify-content:space-between;gap:12px}.tag{background:#f7e9c3;color:#604c24;border-radius:99px;padding:5px 10px;font-size:.7rem;font-weight:800;text-transform:uppercase;letter-spacing:.06em}.art-frame{background:#eef1f3;padding:18px;border-radius:14px;min-height:330px;display:grid;place-items:center}#art{width:min(100%,330px);background:white;box-shadow:0 5px 18px #17203d1a}#art svg,#art img{display:block;width:100%;height:auto}
+.samples,.actions{display:flex;gap:8px;flex-wrap:wrap;margin-top:14px}.samples button,.actions button{border:1px solid #cfc9bd;background:white;border-radius:999px;padding:9px 14px;color:var(--ink)}.samples button[aria-pressed="true"]{background:var(--ink);color:white}.actions button:hover,.samples button:hover{border-color:var(--blue)}.small{font-size:.82rem;color:var(--muted)}
+.steps{background:#eff2f7}.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.card{background:white;border:1px solid #dfe3eb;border-radius:18px;padding:24px}.num{color:var(--coral);font-family:Georgia,serif;font-size:2rem}.card h3{font-size:1.25rem}.faq{max-width:800px}details{border-top:1px solid var(--line);padding:17px 0}details:last-child{border-bottom:1px solid var(--line)}summary{cursor:pointer;font-weight:700}
+footer{background:#252b3d;color:#f4f1e9;padding:30px 0}footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;font-size:.85rem}
+@media(max-width:760px){.hero,.studio{grid-template-columns:1fr}.hero{gap:35px;padding-top:40px}.cards{grid-template-columns:1fr}.navlinks{gap:12px}.section{padding:50px 0}.badge{width:80px;height:80px;font-size:.8rem}.row{grid-template-columns:1fr}}
+@media print{@page{size:letter;margin:.4in}body *{visibility:hidden}#art,#art *{visibility:visible}#art{position:absolute;top:0;left:0;width:100%;max-width:none;box-shadow:none}#art svg,#art img{width:100%;max-height:9.5in;object-fit:contain}}
+@media print{body>*:not(main),main>*:not(#studio),#studio .section-head,#studio .studio>.panel:first-child,#studio .preview-top,#studio .samples,#studio .actions,#studio .small{display:none!important}#studio{padding:0;margin:0;max-width:none}#studio .studio{display:block}#studio .panel{padding:0;border:0;box-shadow:none}#studio .art-frame{display:block;padding:0;min-height:0;background:white}#art{position:static;width:100%;box-shadow:none}#art svg,#art img{display:block;width:auto;max-width:100%;max-height:9in;margin:auto}}
+</style>
+</head>
+<body>
+<header><nav aria-label="Main navigation"><a class="brand" href="#top">Paper<span>Bloom</span> ✳</a><div class="navlinks"><a href="#studio">Studio</a><a href="#how">How it works</a><a href="#faq">FAQ</a></div></nav></header>
+<main id="top">
+<section class="wrap hero">
+<div><div class="eyebrow">A little idea, a page to color</div><h1>AI Coloring Book <em>Generator</em></h1><p class="lead">Turn a spark of imagination into a printable page. Choose a subject and level of detail, or explore an illustrated sample while the AI connection is being set up.</p><a class="cta" href="#studio">Explore the studio →</a><p class="hero-note">Local preview · No account required for samples · AI service not yet configured</p></div>
+<div class="hero-art" aria-label="Illustrated example of a garden coloring page"><div class="sheet">
+<svg viewBox="0 0 400 480" role="img" aria-label="Black line drawing of flowers in a garden" xmlns="http://www.w3.org/2000/svg"><rect width="400" height="480" fill="white"/><g fill="none" stroke="#273043" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+<path d="M80 400 Q200 355 320 400 M200 400V230 M200 330 Q145 290 116 320 Q142 354 200 343 M200 300 Q255 260 284 285 Q270 318 200 315"/>
+<circle cx="200" cy="175" r="26"/><ellipse cx="200" cy="115" rx="22" ry="38"/><ellipse cx="200" cy="235" rx="22" ry="34"/><ellipse cx="140" cy="175" rx="38" ry="22"/><ellipse cx="260" cy="175" rx="38" ry="22"/><ellipse cx="157" cy="132" rx="20" ry="32" transform="rotate(-45 157 132)"/><ellipse cx="243" cy="132" rx="20" ry="32" transform="rotate(45 243 132)"/><ellipse cx="157" cy="218" rx="20" ry="32" transform="rotate(45 157 218)"/><ellipse cx="243" cy="218" rx="20" ry="32" transform="rotate(-45 243 218)"/>
+<path d="M75 105 Q92 70 109 105 Q92 91 75 105 M300 70 l5 16 16 5-16 5-5 16-5-16-16-5 16-5z M75 240 q-15-18-24 0 q-8 16 24 29 q32-13 24-29 q-9-18-24 0z"/></g></svg>
+</div><div class="badge">made for<br>coloring ✳</div></div></section>
+<div class="band"><div class="wrap"><span>✦ Imagine a scene</span><span>✦ Pick your detail level</span><span>✦ Print &amp; color</span></div></div>
+<section id="studio" class="section wrap"><div class="section-head"><div class="eyebrow">The coloring studio</div><h2>Start with an idea</h2><p>Describe a subject and choose a level of detail. This local preview can print and download the labeled samples; AI generation needs a configured server.</p></div>
+<div class="studio"><div class="panel"><h3>Make a page</h3><form id="generator"><label for="prompt">What would you like to color?</label><textarea id="prompt" maxlength="300" required placeholder="A friendly fox reading under a tree"></textarea><div class="row"><div><label for="age">Audience</label><select id="age"><option>Young children</option><option>Older children</option><option>Adults</option></select></div><div><label for="detail">Detail level</label><select id="detail"><option>Simple</option><option>Medium</option><option>Detailed</option></select></div></div><button class="primary" type="submit">Generate coloring page →</button></form><p id="status" class="status" role="status" aria-live="polite">AI is not connected in this preview. Try a sample instead.</p><p class="small">When connected, your prompt will be sent to the configured image provider. Do not include private information.</p></div>
+<div class="panel"><div class="preview-top"><h3>Your canvas</h3><span id="tag" class="tag">Illustrated sample</span></div><div class="art-frame"><div id="art" aria-label="Coloring page preview"></div></div><div class="samples" aria-label="Choose a sample"><button type="button" data-sample="garden" aria-pressed="true">Garden</button><button type="button" data-sample="space" aria-pressed="false">Space</button><button type="button" data-sample="ocean" aria-pressed="false">Ocean</button></div><div class="actions"><button type="button" id="download">Download page</button><button type="button" id="print">Print page</button></div><p class="small">Samples are original illustrations, not AI-generated. Printing uses the browser’s print dialog.</p></div></div></section>
+<section id="how" class="section steps"><div class="wrap"><div class="section-head"><div class="eyebrow">From idea to paper</div><h2>Three simple steps</h2><p>A good coloring page leaves room for the person holding the crayons.</p></div><div class="cards"><article class="card"><div class="num">01</div><h3>Describe a scene</h3><p>Try a subject, setting and mood: “a sleepy cat in a flower garden.”</p></article><article class="card"><div class="num">02</div><h3>Choose the detail</h3><p>Simple outlines suit smaller hands. More detail gives older colorists a longer project.</p></article><article class="card"><div class="num">03</div><h3>Print and make it yours</h3><p>Preview the page, download it or open your browser’s print dialog.</p></article></div></div></section>
+<section id="faq" class="section wrap faq"><div class="eyebrow">Good to know</div><h2>Coloring page questions</h2><details><summary>What is an AI coloring book generator?</summary><p>It uses an image model to turn a written idea into line art intended for coloring. Output quality varies; check the lines and printability before using a page.</p></details><details><summary>Can I try a free coloring page?</summary><p>The illustrated samples in this local preview can be downloaded or printed without an account. AI generation is not active until a service is configured; its costs will depend on that service.</p></details><details><summary>How do I get a better result?</summary><p>Describe one clear subject, a simple background and the amount of detail you want. Ask for clean black outlines and open spaces. Avoid personal information in prompts.</p></details><details><summary>Can I print the pages?</summary><p>Use Print page to open the browser dialog. Choose letter or A4 paper and fit to page; a test print helps check line thickness.</p></details></section>
+</main><footer><div class="wrap"><strong>PaperBloom ✳</strong><span>Local prototype · AI connection and public hosting are not configured</span><a href="#top">Back to top ↑</a></div></footer>
+<script>
+const art = document.getElementById('art');
+const status = document.getElementById('status');
+const tag = document.getElementById('tag');
+const outline = (content, label) => `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 500" role="img" aria-label="${label}"><rect width="400" height="500" fill="white"/><g fill="none" stroke="#273043" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">${content}</g></svg>`;
+const samples = {
+garden: document.querySelector('.sheet svg').outerHTML,
+space: outline('<path d="M200 65 Q105 150 145 300 L255 300 Q295 150 200 65Z M145 275 Q105 275 95 340 L145 320 M255 275 Q295 275 305 340 L255 320 M170 300 Q160 335 180 360 L200 330 L220 360 Q240 335 230 300"/><circle cx="200" cy="175" r="34"/><path d="M70 75 l5 16 16 5-16 5-5 16-5-16-16-5 16-5z M318 115 l5 16 16 5-16 5-5 16-5-16-16-5 16-5z M90 425 Q200 385 310 425"/>', 'Rocket among stars'),
+ocean: outline('<path d="M65 220 Q135 130 260 210 L320 170 L320 270 L260 230 Q135 310 65 220Z M170 173 Q150 135 120 150 Q135 190 170 173 M172 266 Q150 300 120 286 Q140 255 172 266"/><circle cx="105" cy="210" r="8"/><path d="M85 370 Q110 340 135 370 T185 370 T235 370 T285 370 M70 405 Q95 375 120 405 T170 405 T220 405 T270 405 T320 405"/><circle cx="335" cy="95" r="15"/><circle cx="355" cy="55" r="10"/><circle cx="325" cy="135" r="7"/>', 'Fish swimming above waves')
+};
+function showSample(name) {
+  art.innerHTML = samples[name];
+  tag.textContent = 'Illustrated sample';
+  document.querySelectorAll('[data-sample]').forEach(button => button.setAttribute('aria-pressed', String(button.dataset.sample === name)));
+  status.className = 'status';
+  status.textContent = 'Illustrated sample selected. AI needs a configured service.';
+}
+document.querySelectorAll('[data-sample]').forEach(button => button.addEventListener('click', () => showSample(button.dataset.sample)));
+showSample('garden');
+document.getElementById('print').addEventListener('click', () => window.print());
+document.getElementById('download').addEventListener('click', () => {
+  const svg = art.querySelector('svg');
+  const img = art.querySelector('img');
+  const link = document.createElement('a');
+  const url = svg ? URL.createObjectURL(new Blob([svg.outerHTML], {type:'image/svg+xml'})) : img.src;
+  link.href = url; link.download = svg ? 'paperbloom-sample.svg' : (img.src.startsWith('data:image/jpeg;') ? 'paperbloom-page.jpg' : 'paperbloom-page.png'); link.click();
+  if (svg) setTimeout(() => URL.revokeObjectURL(url), 1000);
+});
+document.getElementById('generator').addEventListener('submit', async event => {
+  event.preventDefault();
+  if (location.protocol === 'file:') { status.className = 'status error'; status.textContent = 'Run the local server and configure an image service to generate. Samples are available now.'; return; }
+  const button = event.currentTarget.querySelector('button');
+  button.disabled = true; status.className = 'status'; status.textContent = 'Creating your page…';
+  try {
+    const response = await fetch('/api/generate', {method:'POST', headers:{'Content-Type':'application/json'}, body:JSON.stringify({prompt:document.getElementById('prompt').value.trim(), age:document.getElementById('age').value, detail:document.getElementById('detail').value})});
+    const result = await response.json();
+    if (!response.ok || !['image/png','image/jpeg'].includes(result.mime) || typeof result.image !== 'string' || !/^[A-Za-z0-9+/=]+$/.test(result.image)) throw new Error(result.error || 'Could not create a page.');
+    const image = document.createElement('img'); image.alt = 'Generated coloring page'; image.src = 'data:' + result.mime + ';base64,' + result.image; art.replaceChildren(image);
+    tag.textContent = 'AI-generated'; document.querySelectorAll('[data-sample]').forEach(b => b.setAttribute('aria-pressed','false')); status.textContent = 'Page ready. Check the lines before printing.';
+  } catch (error) { status.className = 'status error'; status.textContent = error.message || 'Generation unavailable. Try again later.'; }
+  finally { button.disabled = false; }
+});
+</script>
+</body>
+</html>
